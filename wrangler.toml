@@ -1,0 +1,16 @@
+# Cloudflare Pages & R2 Configuration
+# This file is used for local development and deployment configuration
+
+name = "gemini-airdrop"
+compatibility_date = "2024-01-01"
+
+# R2 Bucket binding for data storage
+[[r2_buckets]]
+binding = "GEMINI_BUCKET"
+bucket_name = "gemini-airdrop-data"
+preview_bucket_name = "gemini-airdrop-data-preview"
+
+# Environment variables (set these in Cloudflare Dashboard)
+# TELEGRAM_BOT_TOKEN = "your-bot-token"
+# TELEGRAM_CHAT_ID = "your-chat-id"
+# SEND_JSON_FILES = "false"  # Set to "true" to send JSON files to Telegram

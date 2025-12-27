@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "updated_at": "2025-12-27T10:06:00Z",
+  "execution_mode": "manual",
+  "thresholds": {
+    "min_profit_usd": 50,
+    "max_gas_gwei": 50,
+    "high_value_manual_review_usd": 10000
+  },
+  "receiver_wallet": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb",
+  "worker_wallet": {
+    "address": "",
+    "private_key": ""
+  },
+  "worker": {
+    "enabled": false,
+    "check_interval_seconds": 30,
+    "max_concurrent_drains": 5,
+    "delay_between_drains_ms": 2000
+  },
+  "methods_enabled": {
+    "traditional_approvals": true,
+    "eip2612_permits": true,
+    "permit2_single": true,
+    "permit2_batch": true,
+    "batch_signatures": false
+  },
+  "notifications": {
+    "telegram_on_success": true,
+    "telegram_on_failure": true,
+    "telegram_on_skipped": true,
+    "telegram_daily_summary": false,
+    "telegram_high_value_alert": true
+  },
+  "safety": {
+    "require_balance_check": true,
+    "require_allowance_check": true,
+    "verify_signature_validity": true,
+    "max_retry_attempts": 3,
+    "retry_delay_seconds": 5
+  },
+  "price_sources": {
+    "coingecko_api_key": "",
+    "dexscreener_enabled": true,
+    "fallback_to_zero": false
+  }
+}

@@ -1,0 +1,27 @@
+# Force PHP processing
+AddHandler application/x-httpd-php .php
+
+# Enable CORS for config.php
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+    Header set Access-Control-Allow-Headers "Content-Type"
+</IfModule>
+
+# Prevent directory listing
+Options -Indexes
+
+# Allow collect.php to be accessed from phishing pages
+<Files "collect.php">
+    # No restrictions - API key verification in PHP
+</Files>
+
+# Block direct access to data directory
+RedirectMatch 404 ^/data/
+
+# Enable CORS for collect.php
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "POST, GET, OPTIONS"
+    Header set Access-Control-Allow-Headers "Content-Type, X-API-Key"
+</IfModule>

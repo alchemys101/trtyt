@@ -1,0 +1,19 @@
+{
+  "name": "vanillajs-ethers",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "vite --port 3011",
+    "build": "vite build",
+    "build:deploy": "vite build && node build-for-deployment.js"
+  },
+  "dependencies": {
+    "@reown/appkit": "1.8.15",
+    "@reown/appkit-adapter-ethers": "1.8.15",
+    "ethers": "6.13.2"
+  },
+  "devDependencies": {
+    "vite": "7.2.7",
+    "fs-extra": "^11.2.0"
+  }
+}
